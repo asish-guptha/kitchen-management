@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* 🖨️ KOT & RECEIPT PRINTER SETTINGS */
+@media print {
+  @page {
+    margin: 0; /* This hides the browser's default URL, Page Numbers, and Date! */
+    size: 80mm auto; /* Forces the printer to understand it's an 80mm thermal roll */
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    background: white;
+  }
+}

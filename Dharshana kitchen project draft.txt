@@ -1,0 +1,19 @@
+username and passwords.
+admin
+admin
+
+waiter1
+waiter@darshana1
+
+user name: chef_raj
+password: Raj@darshana
+
+http://localhost:5173/menu/3
+http://localhost:5173/login
+http://localhost:5173/kitchen
+http://localhost:5173/signup
+http://localhost:5173/waiter
+http://localhost:5173/admin
+
+
+
